@@ -1,0 +1,32 @@
+PAD BRAIN / Pady
+
+Lokaler Browser-Prototyp von Pad To Home Studios.
+
+Start
+
+1.	Lade index.html herunter.
+2.	Öffne die Datei in einem aktuellen Browser.
+3.	Chat, Lernbeispiele, lokales Gedächtnis und PAD CODE funktionieren ohne KI-API.
+
+Funktionen
+
+•	Pady-Chat mit Ähnlichkeitssuche über gespeicherte Frage-Antwort-Beispiele
+•	Lokales Lernen durch manuelles Hinzufügen und Korrigieren von Beispielen
+•	Lokale Wissenseinträge mit manuellem Prüfstatus
+•	Export/Import von Wissenspaketen
+•	PAD CODE mit HTML-Editor, Sandbox-Vorschau, Projekt-Speicherung und HTML-Export
+•	Vollständiges lokales Backup als JSON
+
+Ehrliche technische Grenzen
+
+Diese Version enthält noch kein eigenes trainiertes Transformer-Sprachmodell. Pady antwortet über eine einfache lokale Ähnlichkeitssuche und gespeicherte Beispiele. Das Beibringen speichert Beispiele, es trainiert noch keine neuronalen Modellgewichte. Es gibt keinen Server und daher keine automatische Synchronisierung oder gemeinsames Lernen über mehrere Geräte hinweg.
+
+Die PAD-CODE-Vorschau läuft in einem sandboxed iframe mit restriktiver Content-Security-Policy. Der HTML-Export läuft beim Öffnen außerhalb dieser Sandbox und sollte nur ausgeführt werden, wenn du dem Code vertraust.
+
+GitHub
+
+Du kannst index.html und README.md in ein neues GitHub-Repository hochladen. Für GitHub Pages kann index.html direkt als Startseite verwendet werden.
+
+Datenschutz
+
+Alle Lern- und Projektinformationen bleiben im lokalen Browser-Speicher, bis der Nutzer sie exportiert. Browserdaten können beim Löschen der Website-Daten verloren gehen. Regelmäßige Backups empfohlen.
